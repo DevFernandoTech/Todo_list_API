@@ -39,6 +39,8 @@ INSTALLED_APPS = [
     'django.contrib.staticfiles',
     'Todo',
     'rest_framework',
+    "Todo_2",
+    "drf_yasg",
 ]
 
 MIDDLEWARE = [
